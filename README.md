@@ -1,5 +1,8 @@
 # Steam TUI
 
+> [!NOTE]
+> **Looking for the native GUI successor?** Check out **[Vapor](https://github.com/jJohn313/vapor)** — a Rust + GPU desktop Steam client evolved from `steam-tui` (`~125 MB` PSS, `0 MB` idle background Steam, built-in 4-layer mod manager, multi-account library, and native store/trailers). `steam-tui` remains available here for terminal-only `fzf` workflows.
+
 A high-performance headless Steam terminal launcher, library manager, and live session monitor for Linux.
 
 Intercepts interactive terminal calls to `steam` to deliver an instantaneous, keyboard-driven `fzf` interface for browsing, launching, installing, and monitoring Steam games across all drives without loading the heavy Steam client UI.
